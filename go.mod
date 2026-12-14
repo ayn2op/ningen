@@ -3,8 +3,8 @@ module github.com/ayn2op/ningen/v3
 go 1.27.0
 
 require (
-	github.com/ayn2op/arikawa/v3 v3.0.0-20261014035141-32b58d8f3755
-	github.com/twmb/murmur3 v1.2.1
+	github.com/ayn2op/arikawa/v3 v3.0.0-20261213044232-6c99f1704184
+	github.com/twmb/murmur3 v1.2.2
 )
 
 require (
